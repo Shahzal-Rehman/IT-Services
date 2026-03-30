@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Golden Hour",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "color": "#ffffff",
+          "name": "Base",
+          "slug": "base"
+        },
+        {
+          "color": "#2f3640",
+          "name": "Contrast",
+          "slug": "contrast"
+        },
+        {
+          "color": "#ffb142",
+          "name": "Primary",
+          "slug": "primary"
+        },
+        {
+          "color": "#ffcc6b",
+          "name": "Secondary",
+          "slug": "secondary"
+        },
+        {
+          "color": "#f9e5b4",
+          "name": "Tertiary",
+          "slug": "tertiary"
+        }
+      ]
+    }
+  }
+}
